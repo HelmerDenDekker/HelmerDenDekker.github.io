@@ -69,6 +69,23 @@ Items:
 
 Goal: Store the data in a structured way, so it can be queried and analyzed.
 
+- Storage for data used in Power BI
+- Query engine based on VLDB engine
+- Data stored in OneLake as delta tables or parkee? files
+- Supports T-SQL (partly)
+- Mirrored databases for replicating data
+
+Features:
+- Virtual warehouse
+- cross-warehouse querying
+- reads/writes delta tables in OneLake
+- ACID compliance and T-SQL support
+
+## Data warehouse versus LakeHouse
+
+Data Warehouse is for structured data. It supports SQL.
+LakeHouse is for all data, structured to unstructured, and it supports Spark.
+
 ## Power BI
 
 Goal: Analyze the data and create dashboards and reports.
@@ -77,6 +94,25 @@ Goal: Analyze the data and create dashboards and reports.
 
 Goal: Ingestion and querying of data in motion.
 
+About fast moving data
+- event driven data processing
+- easily acquire, process and analyze data in motion
+- triggers and alerts
+- all data can be seen in centralized data hub
+
+Items:
+- Eventstream (central place to capture, transform and route real-time events with no-code)
+- Activator 
+- Eventhouse (set of grouped databases)
+- RealTime Dashboard
+
+## Deploy
+
+Ways to deploy Microsoft Fabric workloads and items:
+
+- Azure Devops
+- Fabric REST API's
+- Deployment pipelines
 
 ## *Rapid fire thoughts*
 
