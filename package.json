@@ -1,7 +1,7 @@
 {
   "type": "module",
   "devDependencies": {
-    "lockfile-lint": "5.1.0",
+    "lockfile-lint": "5.1.1",
     "vitepress": "1.6.4"
   },
   "scripts": {
@@ -12,11 +12,6 @@
   "lavamoat": {
     "allowScripts": {
       "vitepress>vite>esbuild": false
-    }
-  },
-  "overrides": {
-    "lockfile-lint": {
-      "yargs": "17.7.2"
     }
   }
 }
